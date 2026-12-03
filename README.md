@@ -1,7 +1,6 @@
 # Ses ve Metin Tabanlı Çok Modlu Duygu Analizi (Multimodal Emotion Analysis)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/icbudaksefa-siber/duygu-analizi/blob/main/tren_colab.ipynb)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/icbudaksefa-siber/duygu-analizi/blob/main/train_colab.ipynb)
 Bu proje, ses kayıtları ve metin verileri üzerinden derin öğrenme modelleri kullanarak duygu analizi gerçekleştiren çok modlu (multimodal) bir yapay zeka sistemidir.
 
 ## 🔗 Eğitilmiş Modeller (Hugging Face)
